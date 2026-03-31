@@ -1,0 +1,2 @@
+# No external dependencies - uses only Python standard library
+# hmac, hashlib, json, os, time, sys, datetime, ctypes
